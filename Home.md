@@ -2,9 +2,9 @@
 
 # Welcome to the Guified Wiki !
 ### Start by:-
-* [Core functions](corefuncs.md)
+* [Core functions](wiki/corefuncs.md)
 * [Modules]()
 * [Debugging]()
 
 ### Tutorials:-
-* [Beginner project setup](tutorials/beginnertutorial.md)
+* [Beginner project setup](wiki/tutorials/beginnertutorial.md)
