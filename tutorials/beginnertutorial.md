@@ -22,7 +22,7 @@ sudo pacman -S love wget unzip
 ### Step 1
 Download Guified
 ```bash
-wget https://github.com/zalanwastaken/guified/releases/download/B-1.0.0/B-1.0.0.zip
+wget https://github.com/zalanwastaken/guified/releases/download/B-2.0.0/B-2.0.0.zip
 ```
 
 ### Step 2
@@ -49,8 +49,8 @@ Move Guified into your project folder
 
 ```bash
 cd ..
-unzip B-1.0.0.zip
-mv B-1.0.0 ./project/libs/guified
+unzip B-2.0.0.zip
+mv B-2.0.0/* ./project/libs/guified
 ```
 
 now your project should look like this
@@ -69,7 +69,7 @@ Use your text editor of choice
 ```lua
 local guified = require("libs.guified") -- the guified API
 --                                              x  y   text
-local text = guified.registry.elements.text:new(0, 0, "Hello world") -- We will create the text object to register
+local text = guified.elements.text:new(0, 0, "Hello world") -- We will create the text object to register
 guified.registry.register(text) -- now we will register the object. if we dont register the object it will not be shown
 ```
 
