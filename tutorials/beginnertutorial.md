@@ -68,8 +68,8 @@ Now we will start by writing some code<br>
 Use your text editor of choice
 ```lua
 local guified = require("libs.guified") -- the guified API
---                                              x  y   text
-local text = guified.elements.text:new(0, 0, "Hello world") -- We will create the text object to register
+--                                       text         x  y
+local text = guified.elements.text("Hello world", 0, 0) -- We will create the text object to register
 guified.registry.register(text) -- now we will register the object. if we dont register the object it will not be shown
 ```
 
