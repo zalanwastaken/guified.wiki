@@ -60,6 +60,7 @@ project
 |-conf.lua
 |-libs/
 | |-guified/
+| | |-...
 ```
 NOTE: the stuff inside the guified folder is not shown here
 
@@ -68,7 +69,7 @@ Now we will start by writing some code<br>
 Use your text editor of choice
 ```lua
 local guified = require("libs.guified") -- the guified API
---                                       text         x  y
+--                                   text         x  y
 local text = guified.elements.text("Hello world", 0, 0) -- We will create the text object to register
 guified.registry.register(text) -- now we will register the object. if we dont register the object it will not be shown
 ```
